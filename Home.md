@@ -17,13 +17,9 @@ install.packages('data.table', dep = TRUE)
 ## source loding
 source("mini-PJ_01.R", encoding="utf-8")
 
-## =========================================
 ## R Studio 옵션 설정하기 (Global Options)
-  출처: https://kkokkilkon.tistory.com/8 [꼬낄콘의 분석일지]
-
-## 한글 주석 깨짐 방지 설정하기 (인코딩) 
+### 한글 주석 깨짐 방지 설정하기 (인코딩) 
  Tools > Global Option > Code > Saving > Default text encoding ==> utf-8
 
-## Change Font Size
+### Change Font Size
  Tools > Global Option > Appearance > Editor font size
-# 
