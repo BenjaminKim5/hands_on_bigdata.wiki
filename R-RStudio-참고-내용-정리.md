@@ -1,3 +1,4 @@
+update: 20.05.14
 update: 19.12.11
 update: 19.09.24
 
@@ -14,7 +15,7 @@ update: 19.09.24
 + install.packages('ggplot2', dep = TRUE)
 + install.packages('data.table', dep = TRUE)
 
-### A-4. source loding
+### A-4. source loading
 + source("mini-PJ_01.R", encoding="utf-8")
 
 ### B. R Studio 옵션 설정하기 (Global Options)
