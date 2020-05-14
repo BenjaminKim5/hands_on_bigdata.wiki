@@ -26,5 +26,6 @@ update: 19.09.24
  Tools > Global Option > Appearance > Editor font size
 
 ### C. R Studio 단축키
-+ 주석 설정/해제: Ctrl + Shift + C
-
++ 주석 설정/해제: Ctrl + Shift + C , Cmd + Shift + C (mac)
++ Run : Ctrl + Enter 
++ Windows 이동: script Win(Ctrl + 1), console Win(Ctrl + 2) 
