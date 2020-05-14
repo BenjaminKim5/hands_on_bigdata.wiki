@@ -24,3 +24,7 @@ update: 19.09.24
 
 #### B-2. Change Font Size
  Tools > Global Option > Appearance > Editor font size
+
+### C. R Studio 단축키
++ 주석 설정/해제: Ctrl + Shift + C
+
